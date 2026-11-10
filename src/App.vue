@@ -505,7 +505,7 @@ function exportOrders(orders) {
             </section>
             <section class="panel ranking-panel" aria-labelledby="ranking-title">
               <div class="panel-heading">
-                <div><h2 id="ranking-title">Top products</h2><p>Ranked by paid revenue</p></div>
+                <div><h2 id="ranking-title">Best products</h2><p>Ranked by paid revenue</p></div>
                 <span class="ranking-icon"><Icon name="products" :size="19" /></span>
               </div>
               <ol v-if="topProducts.length" class="ranking">
