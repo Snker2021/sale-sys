@@ -449,7 +449,7 @@ function exportOrders(orders) {
         <div class="page-heading">
           <div>
             <div class="eyebrow"><span></span> SALES MANAGEMENT</div>
-            <h1>{{ view === 'overview' ? 'Sales overview' : currentNav.label }}</h1>
+            <h1>{{ view === 'overview' ? 'Sales Dashboard' : currentNav.label }}</h1>
             <p>{{ subtitles[view] }}</p>
           </div>
           <div class="page-actions">
